@@ -50,4 +50,4 @@ The app is using these main libraries or external APIs:
 - Use Vite to generate a frontend codebase
 - Use React.js to build the app structure and components
 
-# Please watch the file: "Functional highlight.pdf" for more screenshots
+# Please watch the [Functional highlight](https://github.com/anninh-nguyen/pilatescampus/blob/848d3627872f0bc2bf7f182579c42737e74cf352/Funtional%20highlight.pdf) for more screenshots
